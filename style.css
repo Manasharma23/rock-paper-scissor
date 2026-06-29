@@ -1,0 +1,97 @@
+h1,h2{
+    background-color:yellow;
+    border:1px solid red;
+}
+body{
+    background-color:pink;
+}
+.box{
+    height:100px;
+    width:100px;
+    border:1px solid red;
+    text-align:center;
+    background-color:aquamarine;
+
+}
+#box{
+height:300px;
+    width:100px;
+    background-color:dodgerblue;
+    color:white;
+    border:1px solid black
+
+}
+.para{
+    color:yellow;
+
+}
+.para2{
+    background-color:red;
+}
+
+
+.dark{
+    background-color:black;
+
+}
+.light{
+    background-color:white;
+
+
+}
+
+.hed{
+    background-color: #070f3e;
+    color:white;
+    text-align:center;
+}
+
+
+/* Container that holds the buttons in a perfect line */
+.button-container {
+    display: flex;
+    justify-content: center; /* Centers the whole row on your page */
+    gap: 40px;               /* This provides a clean, sufficient distance between each button */
+    margin: 30px auto;       /* Adds space above and below the row */
+}
+
+/* Base button styling */
+.button-container button {
+    display: flex;
+    flex-direction: column;  /* Places the icon photo ABOVE the text label */
+    align-items: center;     /* Centers the content horizontally */
+    justify-content: center; /* Centers the content vertically */
+    width: 130px;            /* Uniform square/circle width */
+    height: 130px;           /* Uniform square/circle height */
+    border: 4px solid #333;  /* Thick border around the button */
+    border-radius: 50%;      /* Makes the buttons perfectly circular */
+    background-color: #fff;  /* Clean white background */
+    cursor: pointer;         /* Changes cursor to a hand on hover */
+    transition: all 0.2s ease-in-out; /* Smooth animation when clicked */
+}
+
+/* Sizing for the rock, paper, scissor photo icons */
+.button-container button img {
+    width: 50px;             /* Sizes the photo to fit inside the button */
+    height: 50px;
+    margin-bottom: 8px;      /* Adds a little space between the photo and the word text */
+}
+
+/* Word text inside the button */
+.button-container button span {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #333;
+}
+
+/* Interactive Hover effect */
+.button-container button:hover {
+    background-color: #f0f0f0; /* Soft gray highlight when mouse hovers over */
+    transform: scale(1.08);    /* Slightly enlarges the button for a pop-out effect */
+}
+
+/* Interactive Click effect */
+.button-container button:active {
+    transform: scale(0.95);    /* Slightly shrinks when clicked to mimic a real button press */
+}
